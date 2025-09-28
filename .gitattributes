@@ -1,0 +1,39 @@
+# C++ Source Files - treat as text with LF endings
+*.cpp text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.cc text eol=lf
+*.cxx text eol=lf
+*.hxx text eol=lf
+
+# Build files - should be LF
+CMakeLists.txt text eol=lf
+*.cmake text eol=lf
+Makefile text eol=lf
+*.mk text eol=lf
+
+# Binary files - don't modify
+*.exe binary
+*.dll binary
+*.lib binary
+*.a binary
+*.o binary
+*.obj binary
+*.so binary
+*.dylib binary
+
+# Build directories
+build/ export-ignore
+bin/ export-ignore
+lib/ export-ignore
+obj/ export-ignore
+Debug/ export-ignore
+Release/ export-ignore
+x64/ export-ignore
+x86/ export-ignore
+*.vcxproj.user binary
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
